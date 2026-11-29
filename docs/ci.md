@@ -2,8 +2,8 @@
 
 The [workflow](../.github/workflows/ci.yml) verifies source on free
 GitHub-hosted Linux runners for this public repository. It checks Go formatting,
-tests, vet and a compiled binary using the Go version in go.mod. Pull requests
-from this repository and branch pushes can verify without package-write access.
+tests, vet and a compiled binary using the Go version in go.mod. Verification
+runs on pull requests to `dev` or `main`, on main pushes, and on manual runs.
 
 Only a successful push to this repository's main branch publishes an immutable
 linux/amd64 image. The publication job checks out the same verified commit, uses
